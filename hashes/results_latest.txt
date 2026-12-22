@@ -1,52 +1,12 @@
 Portal
-Year 2025 Results
-Student ID
-: 20231744
-Fullname
-: CLEVER BWALYA
-Balance
-: 0.00ZMK
-Date
-: December 22, 2026
-Code
-Course
-Grade
-comment
-TM310
-INFORMATION AND COMMUNICATIONS TECHNOLOGY TEACHING METHODS
-B+
-MERITORIOUS
-PE330
-Educational Research Methods
-C+
-DEFINITE PASS
-ICT361
-INTRODUCTION TO WEB PROGRAMMING
-B
-CREDIT
-ICT350
-OBJECT ORIENTED PROGRAMMING (JAVA)
-B
-CREDIT
-ICT320
-DATA COMMUNICATIONS AND NETWORKING
-C+
-DEFINITE PASS
-You have Passed
-: 100.0% of Your Courses
-Number of Registered Courses
-: 5
-Number of Examined Courses
-: 5
-Number of Passed Courses
-: 5
-Number of Failed Courses
-: 0
-Final Comment:
-:
-CLEAR_PASS
-Carried Courses
-Download 2025 Results
+SECURITY WARNING:
+Restricted action detected. Copying, inspecting, and tampering with this page are disabled.
+Academic Results
+Access Restricted or No Results
+Your current balance is
+1,500.00 ZMK
+.
+Please make sure you have paid in full to view your 2026 results.
 Column Filter
 Close
 Apply
